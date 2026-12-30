@@ -2,3 +2,6 @@ packages:
 - client
 - server
 - definitions
+allowBuilds:
+  '@biomejs/biome': true
+  esbuild: true
